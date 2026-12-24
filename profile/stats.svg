@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Cluas' GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 122, Total Commits  (last year) : 1630, Total PRs: 187, Total Issues: 40, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 122, Total Commits  (last year) : 1631, Total PRs: 187, Total Issues: 40, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 38.68054436125764;
+        stroke-dashoffset: 38.679280624641756;
       }
     }
   
